@@ -1,16 +1,33 @@
-## Hi there 👋
+# Yo, I'm Katelin-Meyers87 📝
 
-<!--
-**Katelin-Meyers87/Katelin-Meyers87** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student · Turning ideas into code
 
-Here are some ideas to get you started:
+**Tech I use:** `Rust & Linux` · `Python & Django` · `Perl` · `Python & SQL` · `Bash` · `Python & Flask`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Languages
+
+- Speaks Malay, Slovak & a bit of Hebrew
+
+### Beyond code
+
+- Enjoys photography
+- Weekends are for side projects and long walks
+
+### Random fact
+
+- ⚡ My side projects have side projects.
+
+### Right now
+
+- 🧪 Exploring debugging
+- 🔨 Building a home lab setup
+- 📚 Learning Perl and Java
+
+### Who am I
+
+- 📍 Based in Dallas United States
+- 💬 Ask me about CSS
+- 🔭 Currently building a game prototype
+- 🎯 Interested in type systems and automation
+
+_Thanks for reading — feel free to look around._
